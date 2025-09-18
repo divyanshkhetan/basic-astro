@@ -12,6 +12,21 @@ A modern React Native application built with Expo that provides daily horoscopes
 - **Modern UI**: Clean, minimal design with responsive typography and smooth animations
 - **Cross-Platform**: Works on iOS, Android, and Web
 
+## 📱 Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/abd79fee-db55-4212-b25a-4f787dbaf16b" alt="Journal Entry View" width="30%" />
+  <img src="https://github.com/user-attachments/assets/dd1c2f36-8936-4c88-a0c3-f2e0863208b4" alt="Journal Screen" width="30%" />
+  <img src="https://github.com/user-attachments/assets/a30b5c4c-967d-4e25-8c58-67916c977f73" alt="Home Screen" width="30%" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/e2968d0c-5506-4dbf-beeb-4a43bf6cd2ae" alt="Zodiac Selection" width="30%" />
+  <img src="https://github.com/user-attachments/assets/8c4535ec-0637-4055-a677-ce13d00bcca9" alt="Horoscope Details" width="30%" />
+</p>
+
+
+
 ## 🚀 Getting Started
 
 ### Prerequisites
